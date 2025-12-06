@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Register</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .wrapper {
+            width: 300px;
+            margin: 100px auto;
+            text-align: center;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .wrapper.active {
+            background-color: #f0f0f0;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="wrapper" id="wrapper">
+        <h2>Login Form</h2>
+        <button class="btn" id="registerLink">Go to Register</button>
+        <button class="btn" id="loginLink">Back to Login</button>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const wrapper = document.querySelector('#wrapper');
+            const registerLink = document.querySelector('#registerLink');
+            const loginLink = document.querySelector('#loginLink');
+
+            registerLink.onclick = () => {
+                wrapper.classList.add('active');
+            };
+
+            loginLink.onclick = () => {
+                wrapper.classList.remove('active');
+            };
+        });
+    </script>
+
+</body>
+
+</html>
